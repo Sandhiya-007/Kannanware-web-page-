@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kannanware Statistics</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .stats-container {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .stat-box {
+            width: 250px;
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 35px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .stat-box h2 {
+            font-size: 50px;
+            color: #0078d4;
+            margin-bottom: 10px;
+        }
+
+        .stat-box p {
+            font-size: 20px;
+            color: #555;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .stats-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .stat-box {
+                width: 90%;
+                max-width: 320px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="stats-container">
+
+        <div class="stat-box">
+            <h2>50+</h2>
+            <p>Employees</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>3</h2>
+            <p>Locations</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>10</h2>
+            <p>SAP Certifications</p>
+        </div>
+
+    </section>
+
+</body>
+</html>
